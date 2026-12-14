@@ -12,5 +12,6 @@ ENV LANG=ja_JP.UTF-8
 ENV TZ=Asia/Tokyo
 
 WORKDIR /app
+RUN npm install --global yarn@1.22.22 --no-audit --no-fund
 COPY . /app
 CMD ["sh", "run.sh"]
